@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Elkhart Edge Barbershop — a sample one-page site for a made-up shop in downtown Elkhart, Indiana.">
+  <title>Elkhart Edge Barbershop</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Elkhart Edge Barbershop, home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 28 40" width="28" height="40">
+          <rect x="10" y="1" width="8" height="4" rx="1" fill="currentColor"/>
+          <rect x="11" y="35" width="6" height="4" rx="1" fill="currentColor"/>
+          <rect x="11.5" y="5" width="5" height="30" rx="1.5" fill="#f4efe6"/>
+          <path d="M11.5 8c3 3 5 5 5 8s-2 5-5 8 5 5 5 8-2 5-5 7" fill="none" stroke="#9b1c1c" stroke-width="2.2"/>
+        </svg>
+      </span>
+      <span class="brand-type">
+        <span class="brand-name">Elkhart Edge</span>
+        <span class="brand-sub">Barbershop</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Page">
+      <a href="#services">Services</a>
+      <a href="#hours">Hours</a>
+      <a href="#find-us">Find us</a>
+      <a class="btn btn-nav" href="mailto:hello@elkhartedge.example?subject=Appointment%20inquiry%20%E2%80%94%20Elkhart%20Edge&body=Hi%20Elkhart%20Edge%2C%0A%0AI%27d%20like%20to%20ask%20about%20a%20visit.%0A%0AName%3A%0APreferred%20day%3A%0AService%3A%0A">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section id="top" class="hero" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="eyebrow">Downtown Elkhart, Indiana</p>
+        <h1 id="hero-title">Elkhart Edge Barbershop</h1>
+        <p class="tagline">Classic cuts, a clean fade, and a chair waiting by the river city.</p>
+        <a class="btn btn-hero" href="mailto:hello@elkhartedge.example?subject=Appointment%20inquiry%20%E2%80%94%20Elkhart%20Edge&body=Hi%20Elkhart%20Edge%2C%0A%0AI%27d%20like%20to%20ask%20about%20a%20visit.%0A%0AName%3A%0APreferred%20day%3A%0AService%3A%0A">Email the shop</a>
+      </div>
+    </section>
+
+    <section id="services" class="section" aria-labelledby="services-title">
+      <div class="wrap">
+        <h2 id="services-title">Services &amp; prices</h2>
+        <p class="lede">Sample menu for this demo shop. Prices are made up.</p>
+        <ul class="menu">
+          <li><span>Classic cut</span><span class="price">$28</span></li>
+          <li><span>Skin fade</span><span class="price">$35</span></li>
+          <li><span>Beard trim</span><span class="price">$18</span></li>
+          <li><span>Cut + beard</span><span class="price">$42</span></li>
+          <li><span>Hot towel shave</span><span class="price">$32</span></li>
+          <li><span>Kids cut <em>(12 and under)</em></span><span class="price">$20</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="hours" class="section section-alt" aria-labelledby="hours-title">
+      <div class="wrap visit">
+        <div>
+          <h2 id="hours-title">Hours</h2>
+          <p class="lede">Sample hours for a made-up shop. Walk-ins welcome when a chair is free.</p>
+          <table class="hours">
+            <caption class="sr-only">Weekly hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday</th><td>Closed</td></tr>
+              <tr><th scope="row">Tuesday</th><td>9:00 a.m. – 6:00 p.m.</td></tr>
+              <tr><th scope="row">Wednesday</th><td>9:00 a.m. – 6:00 p.m.</td></tr>
+              <tr><th scope="row">Thursday</th><td>9:00 a.m. – 6:00 p.m.</td></tr>
+              <tr><th scope="row">Friday</th><td>9:00 a.m. – 6:00 p.m.</td></tr>
+              <tr><th scope="row">Saturday</th><td>8:00 a.m. – 4:00 p.m.</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div id="find-us">
+          <h2 id="find-us-title">Find us</h2>
+          <p class="lede">A map pin on downtown Elkhart, Indiana. This is a sample site, not a real storefront.</p>
+          <address class="addr">
+            Near Main Street &amp; Franklin Street<br>
+            Elkhart, IN 46516
+          </address>
+          <div class="map">
+            <iframe
+              title="Map of downtown Elkhart, Indiana"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=-85.988%2C41.675%2C-85.964%2C41.691&amp;layer=mapnik&amp;marker=41.6829%2C-85.9764"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+          <p class="map-link">
+            <a href="https://www.openstreetmap.org/?mlat=41.6829&amp;mlon=-85.9764#map=16/41.6829/-85.9764" rel="noopener noreferrer">Open a larger map</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" aria-labelledby="contact-title">
+      <div class="wrap">
+        <h2 id="contact-title">Stop in or send a note</h2>
+        <p class="lede">The contact button opens a pre-filled email on your phone or computer. This inbox is a placeholder for the demo.</p>
+        <a class="btn btn-hero" href="mailto:hello@elkhartedge.example?subject=Appointment%20inquiry%20%E2%80%94%20Elkhart%20Edge&body=Hi%20Elkhart%20Edge%2C%0A%0AI%27d%20like%20to%20ask%20about%20a%20visit.%0A%0AName%3A%0APreferred%20day%3A%0AService%3A%0A">Contact the shop</a>
+        <p class="fine">hello@elkhartedge.example</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Elkhart Edge Barbershop</strong> is a made-up shop. This is a sample one-page site, not a real business.</p>
+      <p>© 2026 Sample site · Elkhart, Indiana</p>
+    </div>
+  </footer>
+</body>
+</html>
