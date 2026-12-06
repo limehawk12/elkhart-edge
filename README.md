@@ -7,7 +7,7 @@ Live: https://limehawk12.github.io/elkhart-edge/
 ## v0.1
 
 - One static page: hero, services and prices, hours, downtown Elkhart map, and a Contact button that opens a pre-filled email.
-- Art is a CSS/SVG placeholder (wordmark, palette, gradient hero). Real logo and hero art can drop in later under `assets/v2/`.
+- Art is Game Art Director's logo, palette, and shop-interior hero (webp with jpg fallback; mobile crop under 768px).
 - No sound, bookings, payments, or custom domain.
 
 ## Local

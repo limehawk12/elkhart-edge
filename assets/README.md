@@ -1,5 +1,9 @@
 # Assets
 
-v0.1 ships a CSS/SVG wordmark and a CSS gradient hero (no raster images).
+v0.1 uses Game Art Director's files copied from `/workspace/barbershop-art/out/` (unchanged):
 
-When Game Art Director hands off the logo, colors, and hero image, add them as new files under `assets/v2/` (new paths, so phones do not cache placeholder art). Then point `index.html` at those paths.
+- `logo-256.png`, `logo-512.png` — round badge
+- `favicon-32.png`, `apple-touch-icon.png`
+- `hero-desktop.webp` / `.jpg` (1920×1080) and `hero-mobile.webp` / `.jpg` (1080×1350)
+
+WebP files were already under 250 KB, so they were not re-encoded. Later art drops go in a new path (for example `assets/v2/`) so phones do not cache old files.
